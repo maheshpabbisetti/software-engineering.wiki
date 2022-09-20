@@ -6,3 +6,4 @@ Welcome to the software-engineering wiki!
 ![HOSPITAL MANAGEMENT](https://user-images.githubusercontent.com/113224451/190970213-a4cf4179-700f-4c75-80e9-0a40ec20baa8.png)
 ![ATM SYSTEM](https://user-images.githubusercontent.com/113224451/190973216-77fcfe5a-3f45-4633-8322-b0022f852e13.png)
 ![ONLINE AIRLINE RESERVATION](https://user-images.githubusercontent.com/113224451/191175465-a0fa47f2-9a12-4ba8-9540-d67fc945286a.png)
+![ONLINE VOTING CASE DIAGRAM](https://user-images.githubusercontent.com/113224451/191180932-7a81bac9-e50f-48c0-ab16-6f29778974d1.png)
