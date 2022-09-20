@@ -7,3 +7,4 @@ Welcome to the software-engineering wiki!
 ![ATM SYSTEM](https://user-images.githubusercontent.com/113224451/190973216-77fcfe5a-3f45-4633-8322-b0022f852e13.png)
 ![ONLINE AIRLINE RESERVATION](https://user-images.githubusercontent.com/113224451/191175465-a0fa47f2-9a12-4ba8-9540-d67fc945286a.png)
 ![ONLINE VOTING CASE DIAGRAM](https://user-images.githubusercontent.com/113224451/191180932-7a81bac9-e50f-48c0-ab16-6f29778974d1.png)
+![library management class](https://user-images.githubusercontent.com/113224451/191203647-1d7de5ac-67fc-4b94-86d8-03d81e4c7c57.png)
