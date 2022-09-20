@@ -9,7 +9,6 @@ Welcome to the software-engineering wiki!
 ![ONLINE VOTING CASE DIAGRAM](https://user-images.githubusercontent.com/113224451/191180932-7a81bac9-e50f-48c0-ab16-6f29778974d1.png)
 ![library management class](https://user-images.githubusercontent.com/113224451/191203647-1d7de5ac-67fc-4b94-86d8-03d81e4c7c57.png)
 ![online shopping class](https://user-images.githubusercontent.com/113224451/191212354-20f9eeb7-0220-4420-961f-fcdeb73c44f1.png)
-![ONLINE RAILWAY RESERVATION class](https://user-images.githubusercontent.com/113224451/191216795-ac865150-5c38-4ddb-99ac-34975778cfa9.png)
 ![library management activty diagram](https://user-images.githubusercontent.com/113224451/191216937-68443f7c-51db-4785-9940-079b39a58a46.png)
 ![online voting activity diagram](https://user-images.githubusercontent.com/113224451/191217068-e4110f4b-054a-4b85-8f22-56d45512bd65.png)
 
