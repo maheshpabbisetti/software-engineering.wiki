@@ -14,6 +14,8 @@ Welcome to the software-engineering wiki!
 ![online voting activity diagram](https://user-images.githubusercontent.com/113224451/191217068-e4110f4b-054a-4b85-8f22-56d45512bd65.png)
 ![online shopping activity diagram](https://user-images.githubusercontent.com/113224451/191219679-d727c7ef-491b-4e87-90bd-874190aecba9.png)
 ![online railway activity diagram](https://user-images.githubusercontent.com/113224451/191414080-889e9f9b-b057-427f-825c-ac877a66dd78.png)
+![hospital activity diagram](https://user-images.githubusercontent.com/113224451/191418061-40abca43-5b4a-40f4-9fca-428ea8d16ed8.png)
+
 
 
 
