@@ -43,6 +43,9 @@ cyclomatic complixity raptor
 ![cyclomatic complixity](https://user-images.githubusercontent.com/113224451/191666447-7a6dac16-853c-4a5e-8952-5459a0e7a66b.png)
 string length raptor
 ![string length raptor](https://user-images.githubusercontent.com/113224451/191673817-680e62e2-2dcd-4598-8a92-5a629bca1d09.png)
+division raptor
+![division raptor](https://user-images.githubusercontent.com/113224451/191696133-4388d93d-2cf7-4b72-8b02-f44b04edf466.png)
+
 
 
 
