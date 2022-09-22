@@ -41,6 +41,9 @@ fibbinocci raptor
 ![fibbinocci raptor](https://user-images.githubusercontent.com/113224451/191666213-33c9e611-f58f-4603-99de-2f5ae0c1c131.png)
 cyclomatic complixity raptor
 ![cyclomatic complixity](https://user-images.githubusercontent.com/113224451/191666447-7a6dac16-853c-4a5e-8952-5459a0e7a66b.png)
+string length raptor
+![string length raptor](https://user-images.githubusercontent.com/113224451/191673817-680e62e2-2dcd-4598-8a92-5a629bca1d09.png)
+
 
 
 
