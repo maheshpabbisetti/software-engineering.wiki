@@ -12,6 +12,8 @@ hospital use case
 atm use case
 ![ATM SYSTEM](https://user-images.githubusercontent.com/113224451/190973216-77fcfe5a-3f45-4633-8322-b0022f852e13.png)
 airline use case
+![airline case](https://user-images.githubusercontent.com/113224451/191706864-61fead60-5852-4b85-9775-f7c175521258.jpeg)
+airline class
 ![ONLINE AIRLINE RESERVATION](https://user-images.githubusercontent.com/113224451/191175465-a0fa47f2-9a12-4ba8-9540-d67fc945286a.png)
 voting class
 ![ONLINE VOTING CASE DIAGRAM](https://user-images.githubusercontent.com/113224451/191180932-7a81bac9-e50f-48c0-ab16-6f29778974d1.png)
