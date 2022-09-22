@@ -45,6 +45,9 @@ string length raptor
 ![string length raptor](https://user-images.githubusercontent.com/113224451/191673817-680e62e2-2dcd-4598-8a92-5a629bca1d09.png)
 division raptor
 ![division raptor](https://user-images.githubusercontent.com/113224451/191696133-4388d93d-2cf7-4b72-8b02-f44b04edf466.png)
+prime raptor
+![prime raptor](https://user-images.githubusercontent.com/113224451/191702346-e22573f0-3d5d-4209-b44a-bc3b0d1ef671.png)
+
 
 
 
